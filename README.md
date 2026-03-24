@@ -9,4 +9,4 @@ cantools  generate_c_source MockDbase.dbc
 ## Using Python to decode data from bus vcan0
 https://cantools.readthedocs.io/en/latest/
 
-<img width="1821" height="1003" alt="DecodingDataPython" src="https://github.com/user-attachments/assets/a20135e8-bf81-4c9c-8a72-2d3865dbe972" />
+<img width="1857" height="1019" alt="DecodingDataPython" src="https://github.com/user-attachments/assets/92845c0c-e3e9-4d4a-bd42-4c2b5d8bd5ae" />
